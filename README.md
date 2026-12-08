@@ -1,6 +1,6 @@
 # windowcross
 
-[![Tests](https://github.com/anishpentyala/windowcross/actions/workflows/tests.yml/badge.svg)](https://github.com/anishpentyala/windowcross/actions)
+[![Tests](https://github.com/zq9hlt0/windowcross/actions/workflows/tests.yml/badge.svg)](https://github.com/zq9hlt0/windowcross/actions)
 
 Audit whether explicitly assigned time windows overlap across dataset partitions.
 
